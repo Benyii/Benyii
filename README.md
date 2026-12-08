@@ -174,7 +174,7 @@ $ ls -la ./currently
 
 ```
 $ echo $?
-<!--QUOTE:START-->0   # git commit -m "fix" — the most honest message in the history of software<!--QUOTE:END-->
+<!--QUOTE:START-->0   # stream is live, the build is... let's not talk about the build<!--QUOTE:END-->
 ```
 
 </div>
