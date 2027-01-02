@@ -174,7 +174,7 @@ $ ls -la ./currently
 
 ```
 $ echo $?
-<!--QUOTE:START-->0   # it works on my machine, which is the only one that matters right now<!--QUOTE:END-->
+<!--QUOTE:START-->0   # deployed on a Friday — admin, dev and brave, apparently<!--QUOTE:END-->
 ```
 
 </div>
